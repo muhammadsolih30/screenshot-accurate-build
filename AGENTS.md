@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the requested single-page experience at the index route and put independently named section components under `src/components/landing`; this preserves one scroll-linked pipe across all sections.
+- Use the language context for bilingual presentation and centralized shop contact values; this keeps channel links and translated content consistent.
+- Contact intake is a validated public server function calling a service-only database procedure; this stores requests privately with atomic rate limiting and never exposes visitor data.
+- Store generated photographs as optimized CDN asset pointers; this keeps the repository light and image dimensions stable.
